@@ -1,0 +1,66 @@
+{
+  "flutes": [
+    {
+      "code": "E",
+      "thickness_mm": 1.5,
+      "fold_allowance_mm": 1.5,
+      "typical_use": "Mailer boxes, retail cartons"
+    },
+    {
+      "code": "B",
+      "thickness_mm": 3.0,
+      "fold_allowance_mm": 3.0,
+      "typical_use": "E-commerce shipping boxes, die-cut mailers"
+    },
+    {
+      "code": "C",
+      "thickness_mm": 4.0,
+      "fold_allowance_mm": 4.0,
+      "typical_use": "Standard RSC shipping cartons (FEFCO 0201)"
+    },
+    {
+      "code": "EB",
+      "thickness_mm": 4.5,
+      "fold_allowance_mm": 4.5,
+      "typical_use": "Heavy e-commerce protective mailers"
+    },
+    {
+      "code": "BC",
+      "thickness_mm": 7.0,
+      "fold_allowance_mm": 7.0,
+      "typical_use": "Heavy-duty double-wall export cartons"
+    }
+  ],
+  "styles": [
+    {
+      "fefco": "0201",
+      "name": "Regular Slotted Container (RSC)",
+      "blank_width_formula": "2*(L+W) + glue_tab + 4*t",
+      "blank_height_formula": "H + W + 2*t"
+    },
+    {
+      "fefco": "0203",
+      "name": "Full Overlap Slotted Container (FOL)",
+      "blank_width_formula": "2*(L+W) + glue_tab + 4*t",
+      "blank_height_formula": "H + 2*W + 2*t"
+    },
+    {
+      "fefco": "0421",
+      "name": "Roll-End Front Tuck Mailer",
+      "blank_width_formula": "L + 4*H + 4*t",
+      "blank_height_formula": "2*W + 3*H + 4*t"
+    },
+    {
+      "fefco": "0427",
+      "name": "Self-Locking E-Commerce Mailer (Ear-Lock)",
+      "blank_width_formula": "L + 4*H + dust_flaps + 6*t",
+      "blank_height_formula": "2*W + 3*H + 4*t"
+    },
+    {
+      "fefco": "0713",
+      "name": "Crash-Lock Auto-Bottom Folding Carton",
+      "blank_width_formula": "2*(L+W) + glue_tab + 4*t",
+      "blank_height_formula": "H + W + tuck_flap + 2*t"
+    }
+  ]
+}
